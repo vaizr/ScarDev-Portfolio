@@ -6,7 +6,8 @@ import {
   FiArrowUpRight, FiMenu, FiX, FiCode, FiServer,
   FiZap, FiLayers
 } from "react-icons/fi";
-import { FaDiscord, FaMinecraft } from "react-icons/fa";
+import { FaDiscord } from "react-icons/fa";
+import { SiMinecraft } from "react-icons/si";
 import "./App.css";
 
 const DISCORD_URL = "https://discord.com/users/1508009721758486649";
